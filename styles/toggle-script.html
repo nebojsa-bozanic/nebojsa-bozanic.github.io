@@ -1,0 +1,15 @@
+<script>
+  // Quarto switches the light/dark stylesheet and remembers the choice
+  // (localStorage key "quarto-color-scheme"). We mirror its state onto
+  // <html data-theme="..."> so the palette variables in paleta.css follow.
+  function syncTheme() {
+    var dark = document.body.classList.contains("quarto-dark");
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  }
+  function toggleTheme() {
+    if (window.quartoToggleColorScheme) window.quartoToggleColorScheme();
+    syncTheme();
+  }
+  syncTheme();
+  new MutationObserver(syncTheme).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+</script>

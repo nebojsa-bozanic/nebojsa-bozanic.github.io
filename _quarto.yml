@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  # Files copied as-is into the site (CV, images)
+  resources:
+    - assets/
+
+website:
+  title: "Nebojsa Bozanic, Ph.D."
+  description: "Machine Learning Research Scientist — medical imaging, neural data and reliable machine learning."
+  site-url: "https://nebojsa-bozanic.github.io"
+  page-navigation: false
+  search: false
+  open-graph: true
+  navbar:
+    title: false
+    background: primary
+    right:
+      - text: About
+        href: "#about"
+      - text: Projects
+        href: "#projects"
+      - text: Experience
+        href: "#experience"
+      - text: Publications
+        href: "#publications"
+      - text: CV
+        href: assets/cv/Nebojsa_Bozanic_CV.pdf
+        target: _blank
+
+format:
+  html:
+    theme:
+      # First entry = default theme; the custom button in styles/toggle.html switches between them.
+      light: [cosmo, styles/common.scss, styles/light.scss]
+      dark:  [cosmo, styles/common.scss, styles/dark.scss]
+    css:
+      - styles/paleta.css     # copied verbatim from the course site
+      - styles/toggles.css
+    include-in-header: styles/favicon.html
+    include-before-body: styles/toggle.html
+    include-after-body: styles/toggle-script.html
+    toc: false
+    page-layout: article
+    title-block-style: none
+    smooth-scroll: true
+    anchor-sections: false
+    link-external-newwindow: true
+    link-external-icon: false

@@ -1,0 +1,138 @@
+---
+pagetitle: "Machine Learning Research Scientist"
+---
+
+::: {.hero}
+# Nebojsa Bozanic, Ph.D.
+
+[Machine Learning Research Scientist]{.subtitle}
+
+[Medical Imaging · Neural Data · Reliable Machine Learning]{.focus}
+
+[Computational Neuroscience · Stanford Postdoc · Marie Curie Fellow · ICLR 2023]{.facts}
+
+::: {.links}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/nebojsa-bozanic)
+[<i class="bi bi-github"></i> GitHub](https://github.com/nebojsa-bozanic)
+[<i class="bi bi-mortarboard"></i> Google Scholar](https://scholar.google.com/citations?user=zRR0KDYAAAAJ&hl=en)
+[<i class="bi bi-envelope"></i> Email](mailto:nebojsa@aneural.net)
+[<i class="bi bi-file-earmark-pdf"></i> CV](assets/cv/Nebojsa_Bozanic_CV.pdf){.cv-btn target="_blank"}
+:::
+[<i class="bi bi-geo-alt"></i> Serbia · Open to remote work and relocation]{.location}
+:::
+
+## About {#about}
+
+I develop and evaluate machine learning models for medical imaging and neural data. My current work focuses on mammography lesion detection and clinical AI validation. My industry experience includes computer vision, edge-based fall detection in hospitals and production LLM systems.
+
+I hold a Ph.D. in computational neuroscience and conducted postdoctoral research on high-density EEG at Stanford. I also teach medical image processing and analysis at the University of Novi Sad.
+
+## Selected projects {#projects}
+
+::: {.projects}
+
+::: {.project-card}
+![](assets/img/eeg.webp){.contain .lightbox .only-light group="eeg-light" fig-alt="3D brain model with a deep-brain source, neurofeedback dashboard and EEG traces"}
+![](assets/img/eeg-dark.webp){.contain .lightbox .only-dark group="eeg-dark" fig-alt="3D brain model with a deep-brain source, neurofeedback dashboard and EEG traces"}
+
+::: {.card-body}
+### Deep-brain targets in EEG neurofeedback [Ongoing research]{.badge-soon}
+
+Can scalp EEG reliably measure activity in deep brain regions? We show how cortical signals can
+mimic deep-brain activity and propose a criterion that flags unreliable neurofeedback targets before training.
+
+:::
+:::
+
+::: {.project-card}
+![](assets/img/ash.webp){.contain .lightbox .only-light group="ash-light" fig-alt="ASH overview diagram"}
+![](assets/img/ash-dark.webp){.contain .lightbox .only-dark group="ash-dark" fig-alt="ASH overview diagram"}
+
+::: {.card-body}
+### Activation Shaping for OOD detection
+
+ICLR 2023. A post-hoc method that removes most late-layer activations at inference and rescales the rest, reaching state-of-the-art out-of-distribution detection on ImageNet with no retraining.
+
+::: {.card-links}
+[OpenReview](https://openreview.net/forum?id=ndYXTEL6cZz)
+[arXiv](https://arxiv.org/abs/2209.09858)
+[Code](https://github.com/andrijazz/ash)
+[Project page](https://andrijazz.github.io/ash)
+:::
+:::
+:::
+
+::: {.project-card}
+![](assets/img/chest-ct.webp){.contain .lightbox .only-light group="chest-light" fig-alt="Illustration: chest CT slice, half in grayscale and half in a color map"}
+![](assets/img/chest-ct-dark.webp){.contain .lightbox .only-dark group="chest-dark" fig-alt="Illustration: chest CT slice, half in grayscale and half in a color map"}
+
+::: {.card-body}
+### Medical Image Analysis course
+
+Site for the Medical Image Analysis master's course at the University of Novi Sad, built in Quarto. Modules run from imaging fundamentals to trustworthy evaluation, with hands-on audits of real models.
+
+::: {.card-links}
+[Course site](https://nebojsa-bozanic.github.io/analiza-medicinske-slike/)
+:::
+:::
+:::
+
+::: {.project-card}
+![](assets/img/spiky.webp){.contain .lightbox .only-light group="spiky-light" fig-alt="SPIKY: spike trains in four groups and their time-resolved synchrony profile"}
+![](assets/img/spiky-dark.webp){.contain .lightbox .only-dark group="spiky-dark" fig-alt="SPIKY: spike trains in four groups and their time-resolved synchrony profile"}
+
+::: {.card-body}
+### SPIKY: measuring neural synchrony
+
+An open-source MATLAB tool that shows how synchronous neuronal spike trains are, moment by moment, without writing code. I co-developed it during my Ph.D. and wrote its performance-critical C/MEX code (J. Neurophysiology, 2015).
+
+::: {.card-links}
+[Paper](https://doi.org/10.1152/jn.00848.2014)
+[Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC4455566)
+[arXiv](https://arxiv.org/abs/1410.6910)
+[Software (MATLAB)](https://www.thomaskreuz.org/source-codes/spiky)
+:::
+:::
+:::
+
+:::
+
+## Experience {#experience}
+
+::: {.timeline}
+- [2022–now]{.when} **Teaching Assistant & Researcher**, University of Novi Sad — [Medical Image Analysis](https://nebojsa-bozanic.github.io/analiza-medicinske-slike/) (M.Sc.) and Medical Image Processing (B.Sc.) courses; mammography lesion detection and clinical AI validation (Horizon Europe PATH)
+- [2023–now]{.when} **Founder & ML Consultant**, Aneural Ltd — fall and bed detection on hospital edge cameras (proof of concept), development and evaluation of a production LLM voice agent, topic-drift analysis of market trends; independent EEG neurofeedback research
+- [2021–2023]{.when} **Deep Learning Research Engineer**, Trendage — diagnosed information leakage in virtual try-on models and fixed it with randomized over-masking, cutting FID from 35+ to ~6
+- [2021]{.when} **Deep Learning Researcher**, Wonder Dynamics — 3D human pose estimation and tracking for film production
+- [2018–2020]{.when} **Postdoctoral Research Scholar**, Stanford University — high-density EEG in non-invasive neuromodulation (Parkinson's, tinnitus)
+- [2016–2018]{.when} **Research Associate**, University of Basel · **ML Consultant**, CO3 Ltd & Protech Ltd
+- [2012–2016]{.when} **Ph.D., Computational Neuroscience**, University of Florence — Marie Curie Fellow at the Italian National Research Council
+:::
+
+## Publications {#publications}
+
+::: {.pubs}
+1. A. Djurisic, **N. Bozanic**, A. Ashok, R. Liu.
+   *Extremely Simple Activation Shaping for Out-of-Distribution Detection.*
+   ICLR 2023.
+   [OpenReview](https://openreview.net/forum?id=ndYXTEL6cZz) · [arXiv](https://arxiv.org/abs/2209.09858) · [Code](https://github.com/andrijazz/ash)
+
+2. G. Mijatovic, T. Loncar-Turukalo, **N. Bozanic**, et al.
+   *A Measure of Concurrent Neural Firing Activity Based on Mutual Information.*
+   Neuroinformatics, 2021.
+   [DOI](https://doi.org/10.1007/s12021-021-09515-w) · [bioRxiv](https://doi.org/10.1101/2020.12.16.423134) · [Code](https://github.com/mijatovicg/CFI-MI)
+
+3. E. Satuvuori, M. Mulansky, **N. Bozanic**, et al.
+   *Measures of Spike Train Synchrony for Data with Multiple Time Scales.*
+   Journal of Neuroscience Methods, 2017.
+   [DOI](https://doi.org/10.1016/j.jneumeth.2017.05.028) · [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC5508708)
+
+4. T. Kreuz, M. Mulansky, **N. Bozanic**.
+   *SPIKY: A Graphical User Interface for Monitoring Spike Train Synchrony.*
+   Journal of Neurophysiology, 2015.
+   [DOI](https://doi.org/10.1152/jn.00848.2014) · [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC4455566)
+:::
+
+::: {.footer-note}
+© 2026 Nebojsa Bozanic · Built with [Quarto](https://quarto.org)
+:::

@@ -1,0 +1,51 @@
+/* Theme button: same look as the Medical Image Analysis course site (toggles.css there).
+   Colours come from styles/paleta.css. */
+.theme-toggle {
+  position: fixed;
+  top: 5px;
+  right: 20px;
+  z-index: 1040;            /* above Quarto's navbar (1030) */
+  background: var(--table-bg);
+  border: 2px solid var(--table-border);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+.theme-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.theme-toggle .moon-icon {
+  font-size: 20px;
+  line-height: 1;
+  color: var(--text-color);
+}
+.theme-toggle .sun-icon {
+  display: none;
+  width: 20px;
+  height: 20px;
+  stroke: var(--text-color);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+[data-theme="dark"] .theme-toggle .sun-icon { display: block; }
+[data-theme="dark"] .theme-toggle .moon-icon { display: none; }
+
+/* Leave room in the navbar for the button; hide Quarto's own toggle */
+#quarto-header .navbar-container { padding-right: 80px; }
+.quarto-color-scheme-toggle { display: none !important; }
+
+@media (max-width: 768px) {
+  .theme-toggle { top: 8px; right: 10px; width: 40px; height: 40px; }
+  .theme-toggle .moon-icon { font-size: 16px; }
+  #quarto-header .navbar-container { padding-right: 60px; }
+}

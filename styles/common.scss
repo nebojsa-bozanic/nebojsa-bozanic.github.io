@@ -1,0 +1,147 @@
+/*-- scss:defaults --*/
+
+// Same system font as the Medical Image Analysis course site (Bulma's stack):
+// San Francisco on macOS/iOS, Segoe UI on Windows, Roboto on Android, Ubuntu/Cantarell on Linux.
+$font-family-sans-serif: BlinkMacSystemFont, -apple-system, "Segoe UI", Roboto, Oxygen, Ubuntu,
+  Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$headings-font-family: $font-family-sans-serif;
+$font-size-root: 18px;
+$web-font-path: false;   // no Google Fonts request from the cosmo theme
+$line-height-base: 1.6;
+$headings-font-weight: 600;
+$navbar-font-size: 0.95rem;
+
+/*-- scss:rules --*/
+
+// Wider reading column than Quarto's default article width
+.page-columns main.content { max-width: 920px; }
+
+// ---------- Header ----------
+.hero {
+  padding: 2.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--table-border);
+  margin-bottom: 1rem;
+
+  h1 { font-size: 2.6rem; margin: 0 0 0.3rem; border: none; }
+  p { margin-bottom: 0.35rem; }
+  .subtitle { display: block; font-size: 1.25rem; font-weight: 500; }
+  .focus { display: block; margin-top: 0.15rem; font-size: 1.05rem; opacity: 0.8; }
+
+  .facts {
+    display: block; margin-top: 0.2rem; font-size: 0.9rem;
+    letter-spacing: 0.02em; opacity: 0.75;
+  }
+
+  .location { display: block; margin-top: 0.6rem; font-size: 0.85rem; opacity: 0.7; }
+
+  .links p {
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.1rem; margin-top: 1.2rem;
+  }
+  .links a { text-decoration: none; white-space: nowrap; }
+  .links a i { margin-right: 0.25rem; }
+  .cv-btn {
+    padding: 0.1rem 0.75rem; border: 1px solid currentColor; border-radius: 999px;
+  }
+}
+
+#quarto-header .navbar { box-shadow: var(--shadow); }
+
+h2 { margin-top: 2.6rem; border-bottom: none; }
+
+// ---------- Project cards ----------
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.project-card {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--table-border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--table-bg);
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); }
+
+  // Figure at the top of the card
+  > p:first-child, .quarto-figure { margin: 0; }
+  img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; margin: 0;
+        background: var(--hero-bg); border-bottom: 1px solid var(--table-border); }
+
+  // Wide diagrams: show the whole figure instead of cropping it to 16:9
+  img.contain { object-fit: contain; background: #ffffff; padding: 0.4rem; cursor: zoom-in; }
+
+  .card-body { padding: 0.9rem 1rem 1rem; display: flex; flex-direction: column; flex: 1; }
+  h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+  .card-body > p { font-size: 0.92rem; flex: 1; }
+  .card-links p { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0 0; }
+  .card-links a {
+    font-size: 0.8rem; text-decoration: none;
+    padding: 0.1rem 0.6rem; border: 1px solid currentColor; border-radius: 999px;
+  }
+}
+
+// ---------- Placeholders (remove classes when content is final) ----------
+.badge-soon {
+  font-family: system-ui, sans-serif; font-size: 0.65rem; font-weight: 600;
+  vertical-align: middle; text-transform: uppercase; letter-spacing: 0.04em;
+  padding: 0.15rem 0.45rem; border-radius: 4px; white-space: nowrap;
+  background: var(--zuta); color: #363636;
+}
+a.todo { opacity: 0.55; text-decoration: none; }
+.card-links a.todo { border-style: dashed; }
+a.todo::after {
+  content: " TODO"; font-family: system-ui, sans-serif; font-size: 0.6rem;
+  font-weight: 700; color: var(--narandzasta);
+}
+
+// ---------- Experience timeline ----------
+.timeline ul { list-style: none; padding-left: 0; margin: 1rem 0; }
+.timeline li {
+  position: relative; padding: 0.35rem 0 0.35rem 7.8rem;
+  border-left: 2px solid var(--table-border); margin-left: 0.3rem;
+}
+.timeline li::before {
+  content: ""; position: absolute; left: -6px; top: 0.85rem;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--link-color);
+}
+.timeline .when {
+  position: absolute; left: 1rem; font-variant-numeric: tabular-nums;
+  font-size: 0.9rem; opacity: 0.7;
+}
+@media (max-width: 600px) {
+  .timeline li { padding-left: 1rem; }
+  .timeline .when { position: static; display: block; }
+}
+
+// ---------- Publications ----------
+.pubs ol { padding-left: 1.3rem; }
+.pubs li { margin-bottom: 0.8rem; }
+
+.footer-note {
+  margin-top: 3rem; padding-top: 1rem; font-size: 0.85rem; opacity: 0.6;
+  border-top: 1px solid var(--table-border);
+}
+
+// ---------- Light/dark image pairs ----------
+// Mark images with .only-light / .only-dark; the theme button switches between them.
+.only-dark { display: none !important; }
+[data-theme="dark"] .only-light { display: none !important; }
+[data-theme="dark"] .only-dark { display: block !important; }
+
+// ---------- Phone: compact header, one card per row ----------
+@media (max-width: 640px) {
+  .projects { grid-template-columns: 1fr; }
+  .hero { padding: 1.2rem 0 1rem; }
+  .hero h1 { font-size: 1.5rem; }
+  .hero .subtitle { font-size: 1.05rem; }
+  .hero .focus, .hero .facts { font-size: 0.85rem; }
+  .hero .links p { gap: 0.35rem 0.9rem; margin-top: 0.8rem; font-size: 0.95rem; }
+}
+
+// Dark versions of wide figures: no white frame around them in dark mode
+[data-theme="dark"] .project-card img.contain.only-dark { background: transparent; }
